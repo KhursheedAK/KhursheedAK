@@ -15,7 +15,7 @@
 <br /><br />
 
 <img src="https://raw.githubusercontent.com/KhursheedAK/KhursheedAK/main/assets/executive/title-about.svg" width="100%" alt="01 About Me" />
-<img src="https://raw.githubusercontent.com/KhursheedAK/KhursheedAK/e4ff7e2ac654bf926a5da3bdf6868023121dfe88/assets/executive/about.svg" width="100%" alt="Software Engineer and Full Stack Developer with a BS in Software Engineering from FAST-NUCES. Full Stack Developer at Code &amp; Proof; former Web Development Apprentice at uExel Solutions." />
+<img src="https://raw.githubusercontent.com/KhursheedAK/KhursheedAK/e9252a4c4527499a15f8208db00524a412fb2f27/assets/executive/about.svg" width="100%" alt="Software Engineer and Full Stack Developer with a BS in Software Engineering from FAST-NUCES. Full Stack Developer at Code &amp; Proof; former Web Development Apprentice at uExel Solutions." />
 
 <br /><br />
 
